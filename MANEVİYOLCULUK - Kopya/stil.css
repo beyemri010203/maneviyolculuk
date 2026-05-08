@@ -1,0 +1,215 @@
+
+body{
+	margin:0px;
+	padding:0px;
+	background-color:white;
+	font-family:'Open Sans' sans-serif;
+}  
+
+  #social{
+	 background-color:#AEB877;
+     color:black;
+	 height:80px;
+	 width:100%;
+	 position:sticky;
+	 top:0px;
+     z-index: 1;
+     font-size: 20px;
+     text-align: right;
+     padding: 15px;
+
+  }
+  
+  font{
+	  float:left;
+	  letter-spacing:2px;  
+  }
+  
+  
+  #social>i{
+	  margin-right:10px;
+	  padding-left:0px;
+	  padding:0px;
+  }
+  
+   #social>i:hover{
+	   opacity:0.4;
+	  
+  }
+  
+  #container{
+	  width:80%;
+	  height:auto;
+	  margin:auto;
+  }
+  
+  header{
+	  width:100%;
+	  height:250px;
+	  margin-bottom:5px;
+
+  }
+  
+  #headerResim{
+	  width:100%;
+	  height:300px;
+	  border-bottom-left-radius:10px;
+	  border-bottom-right-radius:10px;
+	  margin-bottom:30px;
+  }
+  
+  section{
+	  width:100%;
+	  height:auto;
+	  background-color:white;
+	  margin-top:25px;
+	  overflow:auto;
+  }
+ 
+  nav{
+	  margin-top:15px;
+	  height:auto;
+	  padding:0;
+  } 
+    .ilceler1, .ilceler2{
+	
+	  width:45%	;
+	  float:left;
+	  margin-top:15px;
+	  margin-right:10px;
+	  height:auto;
+	  padding:0;
+  } 
+  
+  nav ul{
+	  width:(100%-40px);
+	  height:100%;
+	  margin:0;
+	  padding:20px;
+  }
+  
+  nav li{
+	  
+	  list-style-type:none;
+  }
+ 
+ 
+  nav li a{
+	  width:100%;
+	  height:70px;
+	  line-height:50px;
+	  text-decoration:none;
+	  font-size:24px;
+	  font-weight:bold;
+	  text-align:center;
+	  color:black;
+	  border-bottom:2px solid #A3D78A;
+	  padding-left:20px;
+	  padding-top:10px;	
+	  display:block;
+  }
+  
+  nav li a:hover{
+	  color:white;
+	  border-radius:10px;
+	  background-color:#DAD887;
+  }
+  
+  main{
+	  float:left;
+	  height:auto;
+	  width:80%;
+	  padding:10px;
+  }
+  
+  .icerik{
+	  width:80%;
+	  height:auto;
+	  display:inline-block;
+	  margin-right:15px;
+	  border-radius:10px;
+	  text-decoration:none;
+	  color:#000;
+
+  }
+  
+  .vision {
+  background-color: #e8f5e9;
+  padding: 50px 20px;
+  text-align: center;
+  color: #2e7d32;
+  border-radius: 10px;
+  margin: 30px auto;
+  max-width: 800px;
+}
+
+.vision h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.vision p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+footer {
+  background-color: #EEFABD; 
+  padding: 40px 20px;
+
+}
+
+.footer-icerik {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; <!--Yazı solda, menü sağda-->
+  align-items: center;
+  flex-wrap: wrap; <!--  alt alta geçmesi için -->
+}
+
+.footer-icerik p {
+  margin: 0;
+  font-size:25px;
+  color:black; 
+}
+
+
+
+video>süsbitkileri{
+ width:400px;
+height:300px;
+ 
+}
+
+.kutusablonu {
+	display:inline-block;
+	width:450px; height:400px;
+	background-color:;
+	border:2px solid green;
+}
+
+
+.modernntarımm {
+	 width:600px;
+	 height:350px;
+	
+}
+
+.kutusablonu1 {
+	display:inline-block;
+	width:900px; height:800px;
+	background-color:;
+	border:2px solid green;
+}
+
+video>teknolojiktarım{
+ width:1050px;
+height:500px;
+
+
+  
+  
+  
+  
+  
